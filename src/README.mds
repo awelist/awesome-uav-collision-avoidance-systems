@@ -1,41 +1,60 @@
-doc "Awesome Name" {
+doc "Awesome UAV Collision Avoidance Systems" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of frameworks, libraries, research papers, datasets, and tools for Unmanned Aerial Vehicle (UAV) collision avoidance systems.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Collision avoidance systems are essential for the safe operation of UAVs (drones) in both controlled and uncontrolled airspace. These systems prevent mid-air collisions and ground impacts through sensors, algorithms, and communication protocols.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Frameworks & Libraries" {
+    | - [Paparazzi UAV](https://wiki.paparazziuav.org/wiki/Main_Page) – Open-source UAV system supporting sense-and-avoid modules.
+    | - [OpenUAV](https://github.com/uncc-uav-lab/OpenUAV) – Framework supporting UAV swarm control and collision avoidance.
+    | - [PX4 Avoidance](https://github.com/PX4/PX4-Avoidance) – Real-time onboard obstacle avoidance using stereo vision and LiDAR for PX4 autopilot systems.
+    | - [AirSim](https://github.com/microsoft/AirSim) – Drone simulator with support for collision avoidance algorithm testing.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Open-Source Projects" {
+    | - [UAV Collision Avoidance Using ROS](https://github.com/gsilano/UAV_collision_avoidance) – Implementation of collision avoidance systems using ROS and Gazebo.
+    | - [MAVROS Obstacle Avoidance](https://github.com/mavlink/mavros) – Middleware connecting MAVLink-compatible drones with ROS-based obstacle avoidance systems.
+  }
+
+  section "Research Papers" {
+    | - [Survey of UAV Collision Avoidance Systems](https://arxiv.org/abs/1803.04248) – Comprehensive survey covering sensors, algorithms, and regulatory considerations.
+    | - [Real-Time Collision Avoidance for UAVs](https://ieeexplore.ieee.org/document/8793280) – IEEE publication on real-time methods for drone collision avoidance.
+    | - [Sense and Avoid Technologies for UAVs](https://ntrs.nasa.gov/citations/20110008108) – NASA technical report on sense-and-avoid systems for drones.
+    | - [Vision-Based Collision Avoidance](https://www.sciencedirect.com/science/article/pii/S0967066118300025) – Research on computer vision methods for UAV collision prevention.
+  }
+
+  section "Datasets" {
+    | - [Drone Detection Dataset](https://github.com/dataset-ninja/drone-dataset) – Useful for training machine learning models on drone collision scenarios.
+    | - [UAV Obstacle Detection Dataset](https://projects.asl.ethz.ch/datasets/doku.php?id=multi_agent_quadrotor) – ETH Zurich multi-UAV dataset with obstacle information.
+  }
+
+  section "Simulation Tools" {
+    | - [Gazebo](https://gazebosim.org/) – Open-source robotics simulator commonly used for UAV collision avoidance research.
+    | - [RotorS Simulator](https://github.com/ethz-asl/rotors_simulator) – UAV simulation platform for ROS.
+    | - [USSim (UAV Swarm Simulator)](https://github.com/AICPS/USSim) – MATLAB-based simulator supporting multi-UAV collision scenarios.
+  }
+
+  section "Community & Learning" {
+    | - [PX4 Discuss: Avoidance](https://discuss.px4.io/c/avoidance/14) – PX4 community discussions on UAV obstacle avoidance.
+    | - [ROS Discourse](https://discourse.ros.org/) – General robotics and UAV-related threads including collision avoidance systems.
+    | - [UAV Coach Blog](https://uavcoach.com/blog/) – Educational content on drone technology, including safety systems.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)**
+    | - **[Awesome Robotics](https://github.com/awelist/awesome-robotics)**
+    | - **[Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)**
   }
 
   section "Contribute" {
@@ -46,16 +65,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
