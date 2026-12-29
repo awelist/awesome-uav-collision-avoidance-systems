@@ -4,6 +4,10 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
+> A curated list of frameworks, libraries, research papers, datasets, and tools for Unmanned Aerial Vehicle (UAV) collision avoidance systems.
+
+Collision avoidance systems are essential for the safe operation of UAVs (drones) in both controlled and uncontrolled airspace. These systems prevent mid-air collisions and ground impacts through sensors, algorithms, and communication protocols.
+
 ## Table of Contents
 
 - [Frameworks & Libraries](#frameworks-libraries)
@@ -15,10 +19,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of frameworks, libraries, research papers, datasets, and tools for Unmanned Aerial Vehicle (UAV) collision avoidance systems.
-
-Collision avoidance systems are essential for the safe operation of UAVs (drones) in both controlled and uncontrolled airspace. These systems prevent mid-air collisions and ground impacts through sensors, algorithms, and communication protocols.
 
 ## Frameworks & Libraries
 
