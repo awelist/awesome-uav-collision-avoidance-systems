@@ -12,11 +12,13 @@ toc = auto
     | - [OpenUAV](https://github.com/uncc-uav-lab/OpenUAV) – Framework supporting UAV swarm control and collision avoidance.
     | - [PX4 Avoidance](https://github.com/PX4/PX4-Avoidance) – Real-time onboard obstacle avoidance using stereo vision and LiDAR for PX4 autopilot systems.
     | - [AirSim](https://github.com/microsoft/AirSim) – Drone simulator with support for collision avoidance algorithm testing.
+    | - [fencec](https://github.com/mealadev/fencec) – Compiler for clipping GeoJSON no-fly zones and keep-out areas into MAVLink geofences and onboard Lua scripts.
   }
 
   section "Open-Source Projects" {
     | - [UAV Collision Avoidance Using ROS](https://github.com/gsilano/UAV_collision_avoidance) – Implementation of collision avoidance systems using ROS and Gazebo.
     | - [MAVROS Obstacle Avoidance](https://github.com/mavlink/mavros) – Middleware connecting MAVLink-compatible drones with ROS-based obstacle avoidance systems.
+    | - [FlightLang](https://github.com/flightlang/flightlang) – Declarative UAV mission DSL supporting explicit preflight checks, unit-checked variables, and geofence keep-out rules.
   }
 
   section "Research Papers" {
@@ -47,6 +49,8 @@ toc = auto
     | - [Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)
     | - [Awesome Robotics](https://github.com/awelist/awesome-robotics)
     | - [Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)
+    | - [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy) – Autonomy stacks, path planning, and safety systems.
+    | - [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis) – Post-flight telemetry ingestion and diagnostic tools.
   }
 
   section "Contribute" {
