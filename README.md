@@ -58,9 +58,9 @@ Collision avoidance systems are essential for the safe operation of UAVs (drones
 
 ## Related Awesome Lists
 
-- **[Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)**
-- **[Awesome Robotics](https://github.com/awelist/awesome-robotics)**
-- **[Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)**
+- [Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)
+- [Awesome Robotics](https://github.com/awelist/awesome-robotics)
+- [Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)
 
 ## Contribute
 
